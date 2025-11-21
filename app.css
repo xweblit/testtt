@@ -1,0 +1,37 @@
+.poppins{font-family: "Poppins", sans-serif;}
+body{font-family: "Poppins", sans-serif !important;}
+
+/* -- färger -- */
+.text-custome-red{color: #fe1056;}
+.text-custome-red-hover:hover{color: #b80239; transition: ease-in-out 0.3s;}
+.text-custome-red-hover{color: #fe1056;}
+.bg-custome-red{background:#fe1056;}
+.bg-custome-red-hover{background:#fe1056;}
+.bg-custome-red-hover:hover{background:#b40338; transition: 0.2s color;}
+.main-bg{background: #f3f4f6;}
+/* -- komponenet css -- */
+.why-us-card{
+  background: white;
+  height: 20rem;
+  border: rgba(128, 128, 128, 0.292) solid 0.6vw;
+}
+/* -- Sidebar -- */
+.navLink{background: transparent; color: #292929; border-radius: 0.5rem;}
+.navLink:hover{background: #cccccd8e; color: #292929; transition: ease-in-out 0.2s;}
+.navLink-active{background: #fe1056; color: white; border-radius: 0.5rem;}
+/* -- responsiv css för navigation -- */
+/* Dölj mobilnavigation på desktop, visa endast på mobil */
+.mobilNavigation {
+    display: none;
+}
+/* skärmar mindre än 640px (mobil) */
+@media (max-width: 639px) {
+    .mobilNavigation {
+        display: block;
+    }
+}
+@media (max-width: 639px) {
+    .sidebar {
+        transform: translateX(-100%);
+    }
+}
